@@ -114,8 +114,7 @@ Page 4
 ```
 # OUTPUT:
 
-![Uploading sports-day-4k.png…]()
-
+<img width="3840" height="1975" alt="sports-day-4k" src="https://github.com/user-attachments/assets/159636d2-ea32-4a24-960e-2edcd837ca29" />
 
 # RESULT:
 The program to design, develop and deploy a web application for event registration is completed successfully.
